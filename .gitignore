@@ -1,0 +1,25 @@
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100/
+.fseventsd/
+.Trashes
+.TemporaryItems
+.VolumeIcon.icns
+.DocumentRevisions-V100/
+.com.apple.timemachine.donotpresent
+
+# --- Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+System Volume Information/
+
+# --- Gros installeurs (> limite GitHub 100 Mo / avertissement 50 Mo) ---
+# Conservés sur le disque mais non versionnés.
+FACOM_SCANDIAG/exe/SCANDIAG/Facom_ScanDiag_setup.exe
+FACOM_SCANDIAG/driver/BTW_5.5.0.8200/Setup_XP.exe
+FACOM_SCANDIAG/driver/BTW_5.5.0.8200/Setup_Vista_WIN7.exe
